@@ -2,7 +2,7 @@ import { motion } from 'motion/react';
 import { MessageCircle } from 'lucide-react';
 
 export default function WhatsAppButton() {
-  const whatsappNumber = '+923003060604';
+  const whatsappNumber = '+000000000000';
   const message = 'Hello! I would like to inquire about your services at Bella Reiki Center.';
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 

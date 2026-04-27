@@ -7,20 +7,20 @@ export default function Contact() {
     {
       icon: <Phone className="text-purple-600" />,
       label: 'Call Us',
-      value: '+92 300 3060604',
-      href: 'tel:+923003060604'
+      value: '+00 000 0000000',
+      href: 'tel:+000000000000'
     },
     {
       icon: <Mail className="text-purple-600" />,
       label: 'Email Support',
-      value: 'javedazeemi27@gmail.com',
-      href: 'mailto:javedazeemi27@gmail.com'
+      value: 'info@bellareiki.com',
+      href: 'mailto:info@bellareiki.com'
     },
     {
       icon: <MessageCircle className="text-green-500" />,
       label: 'WhatsApp',
-      value: '+92 300 3060604',
-      href: 'https://wa.me/+923003060604'
+      value: '+00 000 0000000',
+      href: 'https://wa.me/+000000000000'
     }
   ];
 

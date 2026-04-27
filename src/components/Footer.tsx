@@ -46,25 +46,25 @@ export default function Footer() {
           <h4 className="text-white font-bold tracking-wider">Contact Info</h4>
           <div className="space-y-4">
             <a 
-              href="tel:+923003060604" 
+              href="tel:+000000000000" 
               className="flex items-center gap-3 hover:text-purple-400 transition-colors"
             >
               <Phone size={18} className="text-slate-500" />
-              <span>+92 300 3060604</span>
+              <span>+00 000 0000000</span>
             </a>
             <a 
-              href="mailto:javedazeemi27@gmail.com" 
+              href="mailto:info@bellareiki.com" 
               className="flex items-center gap-3 hover:text-purple-400 transition-colors"
             >
               <Mail size={18} className="text-slate-500" />
-              <span>javedazeemi27@gmail.com</span>
+              <span>info@bellareiki.com</span>
             </a>
             <div className="flex items-start gap-3">
               <MapPin size={18} className="text-slate-500 mt-1" />
               <span>Pakistan (Online & Local Sessions)</span>
             </div>
             <a 
-              href="https://wa.me/+923003060604" 
+              href="https://wa.me/+000000000000" 
               className="flex items-center gap-2 bg-green-500/10 text-green-500 px-4 py-2 rounded-xl text-sm font-bold w-fit hover:bg-green-500/20 transition-all border border-green-500/20"
             >
               <MessageCircle size={16} />
